@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Pedro Henrique Schell</h1>
 
 <p align="center">
-💻 Back-End Software Engineer<br>
+💻 Back-End & AI Software Engineer<br>
 ⚙️ APIs • Databases • Automation • LLM-powered agents<br>
 🇧🇷 Brazil
 </p>
@@ -9,6 +9,10 @@
 <p align="center">
 🎓 Systems Analysis and Development graduate from Unisinos, based in Brazil.<br>
 👾 Currently building automation and internal tooling for paid media operations.
+</p>
+
+<p align="center">
+<a href="https://pedroschell.dev/github"><img alt="Portfolio: pedroschell.dev" src="https://img.shields.io/badge/Portfolio-pedroschell.dev-4FB8CC?style=for-the-badge&labelColor=0A0B0D"></a>
 </p>
 
 ##
@@ -37,10 +41,8 @@
 ### Let's connect
 
 <p>
-<a href="mailto:pedrohenrique.schell@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/pedro-henrique-schell" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://www.instagram.com/schell.pedro/" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+<a href="https://pedroschell.dev/github"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-4FB8CC?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/pedro-henrique-schell/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"></a>
+<a href="mailto:pedrohenrique.schell@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://wa.me/555198229036"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
 </p>
