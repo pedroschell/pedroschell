@@ -44,5 +44,4 @@
 <a href="https://pedroschell.dev/github"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-4FB8CC?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/pedro-henrique-schell/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"></a>
 <a href="mailto:pedrohenrique.schell@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://wa.me/555198229036"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
 </p>
